@@ -118,7 +118,7 @@ export const ROADMAP_CONTENT: Record<Language, RoadmapContent> = {
       openInfographic: 'Открыть инфографику',
     },
     infographic: {
-      imagePath: `${BASE}assets/aistudio/Gemini_Generated_Image_rq30jxrq30jxrq30__1__b8e96cb8.jpg`,
+      imagePath: `${BASE}assets/aistudio/Gemini_Generated_Image_rq30jxrq30jxrq30_8f5b8ce3.jpg`,
       imageAlt: 'Инфографика: Карьерная дорожная карта Field Testing & QA на русском языке',
       figureLabel: 'Илл. 01 · Инфографика (RU)',
       caption: 'Обзорная схема из 4 разделов: доступные позиции, вход в Web QA, следующий промоушн и актуальные навыки.',
@@ -338,7 +338,7 @@ export const ROADMAP_CONTENT: Record<Language, RoadmapContent> = {
       openInfographic: 'Infografik öffnen',
     },
     infographic: {
-      imagePath: `${BASE}assets/aistudio/Gemini_Generated_Image_rq30jxrq30jxrq30_8f5b8ce3.jpg`,
+      imagePath: `${BASE}assets/aistudio/Gemini_Generated_Image_rq30jxrq30jxrq30__1__b8e96cb8.jpg`,
       imageAlt: 'Infografik: Karriere-Roadmap Field Testing & QA auf Deutsch',
       figureLabel: 'Abb. 01 · Infografik (DE)',
       caption: 'Kompakte Übersicht der 4 Bereiche: verfügbare Positionen, Einstieg in Web QA, nächster Karriereschritt und aktuelle Schwerpunkte.',
