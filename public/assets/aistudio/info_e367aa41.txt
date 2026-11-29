@@ -1,0 +1,199 @@
+## Карьерная дорожная карта: Field Testing & QA (Русская версия)
+
+### 1. Доступные позиции в Field Testing (с учётом текущего опыта и паузы)
+
+Несмотря на перерыв после января 2023 года и обучение в сфере разработки (Flutter/Dart), практический опыт в 3G/4G/5G-тестировании, работе с прототипами, лог-анализе, руководстве командой и полевой валидации в automotive-секторе остаётся востребованным.
+
+* **Automotive / ADAS Test Engineer (Validation Engineer / Testfahrer)**
+* **Суть задач:** Полевая валидация систем автопилота, ассистентов водителя (ADAS), сенсоров, камер, радаров, навигации и V2X в реальных дорожных условиях.
+
+
+* **Почему подходит:** Есть прямой опыт валидации сложных систем автопилота в Германии (Momenta).
+
+
+
+
+* **5G / Network / Drive Test Engineer (Telecom & Operator Testing)**
+* **Суть задач:** Маршрутное и полевое тестирование мобильных сетей (4G/5G), проверка покрытия, пропускной способности, хендоверов и соответствия требованиям операторов связи (carrier validation).
+
+
+* **Почему подходит:** Более 500 проведённых сетевых и функциональных тестов на прототипах в Thundersoft, работа с операторами и вендорами.
+
+
+
+
+* **Connected Vehicle / Smart Mobility Field Tester**
+* **Суть задач:** Проверка стабильности мобильной связи (LTE/5G/C-V2X), телематики и мультимедийных систем автомобиля в движении.
+* **Почему подходит:** Опыт работы со smartphone- и smart-vehicle-проектами в 4G/5G-средах.
+
+
+
+
+* **IoT / Hardware & Lab-to-Field QA Engineer**
+* **Суть задач:** Тестирование «умных» устройств, терминалов, модулей связи и встроенных систем как в лаборатории, так и на реальных объектах.
+* **Почему подходит:** Знание Android OS, ADB, Qualcomm/MTK Tools, Linux и работы с инженерными прототипами.
+
+
+
+
+* **Mobile / Beta & Pre-Release Device QA Specialist**
+* **Суть задач:** Предрелизная проверка мобильных приложений и устройств в реальных сценариях использования (слабый сигнал, перегрев, переключение сетей, фоновые ограничения).
+* **Почему подходит:** Сочетание коммерческого mobile QA и актуальных навыков разработки на Flutter/Dart.
+
+
+
+
+
+### 2. Вход в Web QA (сертификация и практический минимум)
+
+* **Сертификация ISTQB Certified Tester Foundation Level (CTFL v4.0):**
+* **Сроки:** 3–6 недель при самостоятельной подготовке (1–2 часа в день), так как база тест-дизайна и баг-репортинга уже знакома.
+* **Стоимость в Германии:** около **225 € нетто** (примерно **267,75 € брутто** с учётом НДС) за экзамен без обязательной покупки курсов.
+
+
+* **Технический стек для старта в Web QA:**
+* Уверенная работа с **Chrome / Firefox DevTools** (Elements, Console, Network, Application/Storage).
+* Проверка **REST API** и HTTP-запросов (Postman, анализ статусов, заголовков, токенов авторизации).
+* Базовые **SQL-запросы** для проверки данных в БД, понимание кроссбраузерности и адаптивной вёрстки (HTML/CSS/JS).
+
+
+
+
+* **Портфолио (чтобы закрыть отсутствие коммерческого Web QA):**
+* Подготовить 1–2 показательных кейса по реальному веб-приложению: тест-план, чек-лист, структурированные баг-репорты (со скриншотами и логами Network/Console) и базовый UI-автотест (например, на **Playwright** или **Cypress**).
+
+
+
+### 3. Следующий промоушн с позиции Mobile Field Test Engineer
+
+* **Senior / Lead Field Test Engineer (или Team Lead):**
+* Координация многорегиональных проектов, менторство и онбординг новых инженеров, контроль качества отчётности и коммуникация с клиентами, операторами и вендорами.
+
+
+
+
+* **Test Automation / Tooling Engineer:**
+* Разработка утилит и **Python-скриптов** для автоматического парсинга логов, сбора сетевых метрик, фильтрации аномалий и подготовки отчётов. Естественный мостик между field testing и разработкой.
+
+
+* **RF / Network / Modem / Protocol Validation Engineer:**
+* Углубление в радиопараметры, 5G SA/NSA, хендоверы, пропускную способность и совместимость модемов/чипсетов с требованиями мобильных операторов.
+
+
+
+
+* **Test Project Coordinator / QA Lead:**
+* Планирование циклов тестирования, управление приоритетами совместно с R&D, контроль эскалаций и релизных критериев качества.
+
+
+
+### 4. Что обновить и подтянуть уже сейчас
+
+* **Актуальные сценарии 5G:** 5G Standalone (SA), VoNR (Voice over New Radio), межтехнологические хендоверы (5G SA ↔ LTE ↔ fallback) и энергопотребление модемов.
+* **Автоматизация разбора логов:** Связка классического анализа модемных/ADB-логов с **Python** и современными ИИ-инструментами для быстрого поиска корневых причин и сокращения времени на воспроизведение багов.
+
+
+* **Особенности современного Android:** Жёсткие фоновые ограничения (Doze, App Standby, фоновая геолокация и сетевые лимиты) и их влияние на стабильность связи.
+* **Подача паузы и готовность к мобильности:** Чёткая аргументация для интервью (перерыв был использован для целенаправленного изучения разработки приложений на Flutter/Dart, что усилило понимание архитектуры ПО «изнутри»), а также готовность к командировкам, водительским тестам и релокации по Германии.
+
+
+
+---
+
+## Karriere-Roadmap: Field Testing & QA (Deutsche Version)
+
+### 1. Verfügbare Positionen im Field Testing (unter Berücksichtigung von Erfahrung & Lernpause)
+
+Trotz der beruflichen Pause seit Januar 2023 und der Weiterbildung im Bereich App-Entwicklung (Flutter/Dart) bleibt die fundierte Praxiserfahrung in 3G/4G/5G-Tests, Prototypen-Validierung, Log-Analyse, Teamführung sowie Automotive-Feldtests auf dem deutschen Markt hochrelevant.
+
+* **Automotive / ADAS Test Engineer (Validation Engineer / Testfahrer)**
+* **Aufgabenfokus:** Feldvalidierung von Autopilot-Systemen, Fahrerassistenzsystemen (ADAS), Sensorik (Kamera, Radar, LiDAR), Navigation und V2X unter realen Fahrbedingungen.
+
+
+* **Passung:** Direkte Vorerfahrung in der Validierung komplexer Autopilot-Systeme in Deutschland (Momenta).
+
+
+
+
+* **5G / Network / Drive Test Engineer (Telecom & Operator Testing)**
+* **Aufgabenfokus:** Durchführen von Drive- und Walk-Tests in 4G/5G-Netzen, Prüfung von Netzabdeckung, Datendurchsatz, Handover-Stabilität und Carrier Validation.
+
+
+* **Passung:** Über 500 durchgeführte Netzwerk- und Funktionstests auf Prototypgeräten bei Thundersoft in Zusammenarbeit mit internationalen Netzbetreibern.
+
+
+
+
+* **Connected Vehicle / Smart Mobility Field Tester**
+* **Aufgabenfokus:** Absicherung der mobilen Konnektivität (LTE/5G/C-V2X), Telematik und Infotainment-Systeme im Fahrbetrieb.
+* **Passung:** Erfahrung mit Smartphone- und Smart-Vehicle-Projekten in 4G/5G-Testumgebungen.
+
+
+
+
+* **IoT / Hardware & Lab-to-Field QA Engineer**
+* **Aufgabenfokus:** System- und Feldtests für vernetzte Endgeräte, Terminals, Kommunikationsmodule und Embedded-Systeme im Labor und im Außeneinsatz.
+* **Passung:** Sicherer Umgang mit Android OS, ADB Tools, Qualcomm & MTK Tools, Linux sowie Prototyp-Hardware.
+
+
+
+
+* **Mobile / Beta & Pre-Release Device QA Specialist**
+* **Aufgabenfokus:** Vorab-Validierung mobiler Apps und Endgeräte unter realen Nutzungsbedingungen (schwache Netzabdeckung, Wärmeentwicklung, Netzwechsel, Hintergrundbeschränkungen).
+* **Passung:** Kombination aus mehrjähriger Mobile-QA-Praxis und aktuellem Know-how in der Flutter/Dart-Entwicklung.
+
+
+
+
+
+### 2. Einstieg in Web QA (Zertifizierung & Praxisnachweise)
+
+* **Zertifizierung ISTQB Certified Tester Foundation Level (CTFL v4.0):**
+* **Zeitaufwand:** ca. 3–6 Wochen im Selbststudium (1–2 Stunden täglich), da Grundlagen wie Testdesign, Teststufen und Bug-Reporting bereits aus der Praxis bekannt sind.
+* **Prüfungskosten in Deutschland:** ca. **225 € zzgl. MwSt.** (rund **267,75 € brutto**) für die reine Prüfung ohne verpflichtenden Vorbereitungskurs.
+
+
+* **Technischer Fokus für den Start im Web QA:**
+* Sicherer Umgang mit **Chrome / Firefox DevTools** (Elements, Console, Network, Application/Storage).
+* Prüfen von **REST-APIs** und HTTP-Requests (Postman, Statuscodes, Header, Authentifizierungs-Tokens).
+* Grundlegende **SQL-Abfragen** zur Datenvalidierung sowie Verständnis von Cross-Browser-Kompatibilität und responsivem Webdesign (HTML/CSS/JS).
+
+
+
+
+* **Portfolio (um fehlende kommerzielle Web-QA-Praxis auszugleichen):**
+* 1–2 aussagekräftige Fallstudien zu einer realen Webanwendung vorbereiten: Testplan, Checkliste, strukturierte Bug-Reports (inkl. Screenshots sowie Network-/Console-Logs) und ein erster UI-Autotest (z. B. mit **Playwright** oder **Cypress**).
+
+
+
+### 3. Nächster Karriereschritt aus der Position Mobile Field Test Engineer
+
+* **Senior / Lead Field Test Engineer (oder Team Lead):**
+* Steuerung länderübergreifender Testprojekte, Einarbeitung und Mentoring neuer Teammitglieder, Qualitätssicherung des Reportings sowie direkte Kommunikation mit Kunden, Netzbetreibern und Herstellern.
+
+
+
+
+* **Test Automation / Tooling Engineer:**
+* Entwicklung von **Python-Skripten** und internen Tools zur automatisierten Log-Analyse, Erfassung von Netzmetriken und Fehlerfilterung – eine ideale Brücke zwischen Field Testing und Softwareentwicklung.
+
+
+* **RF / Network / Modem / Protocol Validation Engineer:**
+* Tiefere Spezialisierung auf Funkparameter, 5G SA/NSA, Handover-Szenarien, Durchsatzmessungen und die Kompatibilität von Modems/Chipsätzen mit Operator-Spezifikationen.
+
+
+
+
+* **Test Project Coordinator / QA Lead:**
+* Planung von Testzyklen, Abstimmung von Fehlerprioritäten mit R&D-Teams, Eskalationsmanagement und Verantwortung für Release-Freigabekriterien.
+
+
+
+### 4. Was jetzt konkret aktualisiert werden sollte
+
+* **Aktuelle 5G-Szenarien:** 5G Standalone (SA), VoNR (Voice over New Radio), Inter-RAT-Handover (5G SA ↔ LTE ↔ Fallback) sowie Energieeffizienz moderner Modems.
+* **Automatisierte Log-Analyse:** Kombination aus klassischer Modem-/ADB-Log-Auswertung, **Python** und modernen KI-Werkzeugen, um Ursachenanalysen (Root Cause Analysis) deutlich zu beschleunigen.
+
+
+* **Aktuelles Android-Verhalten:** Strenge Hintergrund- und Energiesparmechanismen (Doze, App Standby, Hintergrund-Standort- und Netzbeschränkungen) und deren Auswirkungen auf mobile Dienste.
+* **Klare Argumentation zu Lernpause & Mobilität:** Die berufliche Pause im Interview als gezielte Weiterbildung in der App-Entwicklung (Flutter/Dart) positionieren, durch die das Verständnis für Softwarearchitektur vertieft wurde – ergänzt durch klare Bereitschaft zu Dienstreisen, Testfahrten und einem Umzug innerhalb Deutschlands.
